@@ -27,7 +27,7 @@ namespace _16_2
                     maxTovar=tovar;
                 }
             }
-            Console.WriteLine($"{maxTovar.Code} {maxTovar.Name} {maxTovar.Price}");
+            Console.WriteLine($"Самым дорогим является {maxTovar.Name}");
             Console.ReadKey();
         }
     }
